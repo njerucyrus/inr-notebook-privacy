@@ -1,6 +1,6 @@
 # INR Notebook — privacy policy and terms of use
 
-The privacy policy and terms of use for the INR Notebook Android app, published with GitHub Pages so Google Play has public URLs to link to.
+The privacy policy and terms of use for the INR Notebook app, for Android and iPhone, published with GitHub Pages so Google Play has public URLs to link to.
 
 **Privacy policy:** https://njerucyrus.github.io/inr-notebook-privacy/
 **Terms of use:** https://njerucyrus.github.io/inr-notebook-privacy/terms.html
